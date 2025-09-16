@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Course Page Layout</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Row styles */
+        .row1 {
+            background-color: #4CAF50; /* Green */
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .row2 {
+            background-color: #f2f2f2; /* Light Gray */
+            padding: 40px;
+            text-align: center;
+        }
+
+        .row3 {
+            display: flex;
+        }
+
+        /* Column styles in row3 */
+        .column {
+            flex: 1;
+            padding: 20px;
+            text-align: center;
+            color: white;
+        }
+
+        .column1 {
+            background-color: #2196F3; /* Blue */
+        }
+
+        .column2 {
+            background-color: #FF5722; /* Deep Orange */
+        }
+
+        .column3 {
+            background-color: #9C27B0; /* Purple */
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Row 1: Header -->
+    <div class="row1">
+        <h1>Course Page</h1>
+    </div>
+
+    <!-- Row 2: Main Content -->
+    <div class="row2">
+        <h2>Welcome to the Course</h2>
+        <p>This is the main content area for announcements, modules, and more.</p>
+    </div>
+
+    <!-- Row 3: Footer with 3 Columns -->
+    <div class="row3">
+        <div class="column column1">
+            <h3>About</h3>
+            <p>Details about the course</p>
+        </div>
+        <div class="column column2">
+            <h3>Resources</h3>
+            <p>Books, PDFs, Links</p>
+        </div>
+        <div class="column column3">
+            <h3>Contact</h3>
+            <p>Email or Help Desk</p>
+        </div>
+    </div>
+
+</body>
+</html>
